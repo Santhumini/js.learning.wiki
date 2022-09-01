@@ -250,7 +250,31 @@ ________________________________________________________________________________
         }
     }
   ],
+_________________________________________________________________________________________________________________________________________________________
+communications: communications means  Referral another provider it comes under communications
 
+"communications" : [
+        {
+            "_id" : ObjectId("61da1bf11c08ec82171f1136"),
+            "codes" : {
+                "LOINC" : [
+                    "11488-4"
+                ]
+            },
+            "mood_code" : "EVN",
+            "_type" : "Communication",
+            "start_time" : NumberLong(1638316800),
+            "end_time" : NumberLong(1638316800),
+            "description" : "Closing the Referral Loop",
+            "direction" : "communication_from_provider_to_provider",
+            "oid" : "2.16.840.1.113883.3.560.1.29",
+            "cda_identifier" : {
+                "_id" : ObjectId("61da1bf11c08ec82171f1137"),
+                "root" : "1.3.6.1.4.1.115",
+                "extension" : "5a02568e63623904b64f56bd"
+            }
+        }
+    ],
 _________________________________________________________________________________________________________________________________________________________
 
   "dischargeDisposition" : {
